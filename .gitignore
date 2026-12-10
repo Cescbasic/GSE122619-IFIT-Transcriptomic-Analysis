@@ -1,0 +1,8 @@
+results/
+*.bam
+*.bai
+.Rhistory
+.RData
+.Rproj.user/
+metadata.tsv
+counts.tsv
